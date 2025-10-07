@@ -1,0 +1,226 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+.incarousel {
+    top: 40vh;
+}
+
+.navbar {
+    background-color: #f8f9fa;
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+    height: 70px;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.08), 0 3px 3px rgba(0, 0, 0, 0.12);
+
+}
+
+.ten {
+    margin-top: 15vh;
+        margin-bottom: 15vh;
+}
+
+.one {
+    height: 65vh;
+    max-width: 100%;
+    background-image: url(./asserts/pulla.jpeg);
+    background-color: #222222;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bavan {
+    color: white;
+    font-weight: 700;
+    font-size: 9vh;
+    letter-spacing: -2px;
+    margin-top: 10vh;
+}
+
+textarea {
+    width: 60vh;
+    height: 40vh;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid rgba(128, 128, 128, 0.327);
+    margin-top: 2vh;
+}
+
+.head {
+    margin-top: 5vh;
+    margin-left: 20vh;
+}
+
+.call {
+    margin-top: 2vh;
+    margin-left: 5vw;
+
+}
+
+.inp {
+    /* max-width: 800px; */
+    width: 60vh;
+    border: 1px solid rgba(128, 128, 128, 0.532);
+    height: 8vh;
+}
+
+.ball {
+    margin-left: 4vw;
+    margin-top: 2vh;
+    width: 60vh;
+    height: 6vh;
+    border-radius: 10vh;
+    font-size: 1rem;
+    /* text-align: center; */
+    background-color: black;
+    color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ball:hover {
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+    background-color: #6c7ae0;
+}
+
+.iconn {
+    margin-left: 8vh;
+    margin-top: 15vh;
+}
+
+.text {
+    margin-top: 15vh;
+    font-weight: 300;
+}
+
+.text2 {
+    font-weight: lighter;
+}
+
+.para {
+    font-weight: 100;
+    color: rgba(128, 128, 128, 0.562);
+    font-size: 0.8rem;
+}
+
+.icon2 {
+    margin-left: 8vh;
+    margin-top: 5vh;
+}
+
+.text1 {
+    /* margin-left: 8vh; */
+    margin-top: 5vh;
+}
+.textt{
+        font-weight: lighter;
+}
+.para1 {
+    font-weight: 100;
+    color: #6c7ae0;
+    font-size: 0.8rem;
+}
+
+.paraaa {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.footer {
+  background-color: #222222;
+  padding: 5rem 0;
+  /* Instead of fixed height */
+}
+
+.foot {
+  color: #e6e6e6;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.foott {
+  color: grey;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.8rem;
+}
+
+.foott1 {
+  color: grey;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.foott1:hover,
+.foott:hover {
+  color: #6c79e0;
+  transition: color 0.2s ease-in-out;
+}
+
+.home{
+    background-color: #f8f9fa;
+}.white{background-color: #f8f9fa;}
+
+
+.ff {
+  font-size: 0.8rem;
+  color: grey;
+  margin-right: 1rem;
+}
+
+.ff:hover {
+  color: #6c79e0;
+  transition: color 0.2s ease-in-out;
+}
+
+.red {
+  background-color: #222222;
+
+  padding: 3rem 0;
+}
+
+.visa {
+  height: 3vh;
+  max-width: 5vh;
+}
+
+.vvv {
+  font-size: 0.8rem;
+  color: grey;
+}
+
+.klk {
+  margin-top: 17.5vh;
+}
+
+.imi {
+  margin-top: 5vh;
+}
+
+.nnn {
+  color: #6c79e0;
+}
+.hunt{
+  margin: 0px;
+  padding: 0px;
+  margin-bottom: -1vh;
+}
+iframe{
+  height: 50vh;
+  width: 100%;
+}

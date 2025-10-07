@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+  font-family: "Open Sans", sans-serif;
+}
+
+.incarousel {
+  top: 40vh;
+}
+
+.navbar {
+  background-color: #f8f9fa;
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+  height: 70px;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.08), 0 3px 3px rgba(0, 0, 0, 0.12);
+
+}
+
+.cin {
+  font-family: "Playfair Display", serif;
+  color: white;
+  font-weight: 500;
+  font-size: 3rem;
+
+
+}
+
+
+.cinn {
+  /* font-family: "Playfair Display", serif; */
+  color: white;
+  font-size: 2.5vh;
+}
+
+.carousel-item img {
+  height: 100vh;
+  /* full screen height */
+  object-fit: cover;
+}
+
+.next1 {
+  margin-top: 10vh;
+  margin-bottom: 10vh;
+}
+
+.carousel {
+  margin-top: 8vh;
+}
+
+
+.text1 {
+  font-size: 2vh;
+}
+
+.white {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+}
+
+/* .pon {
+  padding-top: 3vh; */
+/* padding-left: 3vh; */
+/* top: 130vh;
+} */
+
+img {
+  height: 60vh;
+  width: 110vh;
+}
+/* 
+.col-md-4 {
+  height: 20vh;
+} */
+
+.bavan {
+  margin-bottom: 10vh;
+}
+
+.guma {
+  transition: background-color 0.4s ease;
+}
+
+.guma:hover {
+  background-color: grey;
+
+}
+
+.guma:hover .text,
+.guma:hover .text1 {
+  color: white;
+  border-radius: 2px;
+
+}
+
+.guma img {
+  transition: opacity 0.4s ease;
+  border-radius: 1rem;
+}
+
+.guma:hover img {
+  opacity: 0.5;
+  border-radius: 1rem;
+
+  /* dim image */
+}
+
+.www {
+  padding: 2vh;
+  cursor: pointer;
+}
+
+.overview {
+  /* margin-bottom: 2rem; */
+  letter-spacing: 1px;
+}
+
+.para1 {
+  border-bottom: 0.5px solid black;
+  font-size: 0.8rem;
+}
+
+.para2 {
+  font-size: 0.8rem;
+  color: grey;
+  cursor: pointer;
+}
+
+.para2:hover {
+  border-bottom: 0.5px solid black;
+  color: black;
+  transition-timing-function: ease-in-out;
+  transition-duration: 0.3s;
+  cursor: pointer;
+}
+
+.search {
+  height: 9vh;
+  width: 18vw;
+  padding-top: 2.5vh;
+  color: grey;
+  font-weight: 300;
+  font-size: 0.8rem;
+  align-items: center;
+  border-radius: 0.1rem;
+
+}
+
+.search:hover {
+  background-color: #6c79e0;
+  color: white;
+  transition-timing-function: ease-in-out;
+  transition-duration: 0.2s;
+  transition-delay: 0.05s;
+}
+
+
+
+
+.mtext {
+  font-size: 0.8rem;
+  color: grey;
+}
+
+.micon {
+  font-size: 0.8rem;
+  color: grey;
+}
+
+.mtextt {
+  font-size: 0.9rem;
+  color: grey;
+}
+.micon:hover,.mtext:hover{
+color: #6c79e0;
+}
+
+
+.LOADMORE {
+  height: 2.5rem;
+  width: 10%;
+  background-color: #e6e6e6;
+  border-radius: 1.5rem;
+  font-size: 1rem;
+  /* margin-left: 40vh; */
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 6rem;
+}
+
+.LOADMORE:hover {
+  color: #e6e6e6;
+  background-color: black;
+  transition-duration: 0.5s;
+  transition-timing-function: ease-in-out;
+}
+
+.paraaa {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.footer {
+  background-color: #222222;
+  padding: 5rem 0;
+
+}
+
+.foot {
+  color: #e6e6e6;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.foott {
+  color: grey;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.8rem;
+}
+
+.foott1 {
+  color: grey;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.foott1:hover,
+.foott:hover {
+  color: #6c79e0;
+  transition: color 0.2s ease-in-out;
+}
+
+input {
+  background-color: #222222;
+  border: none;
+  font-size: 0.9rem;
+  border-bottom: solid 1px grey;
+  width: 100%;
+  /* Full width inside column */
+  padding: 0.5rem 0;
+  color: white;
+}
+
+
+
+.ff {
+  font-size: 0.8rem;
+  color: grey;
+  margin-right: 1rem;
+}
+
+.ff:hover {
+  color: #6c79e0;
+  transition: color 0.2s ease-in-out;
+}
+
+.red {
+  background-color: #222222;
+  /* Remove fixed height */
+  padding: 3rem 0;
+}
+
+.visa {
+  height: 3vh;
+  max-width: 5vh;
+}
+
+.vvv {
+  font-size: 0.8rem;
+  color: grey;
+}
+
+.klk {
+  margin-top: 17.5vh;
+}
+
+.imi {
+  margin-top: 5vh;
+}
+
+.nnn {
+  color: #6c79e0;
+}

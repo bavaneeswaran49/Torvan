@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+  font-family: "Open Sans", sans-serif;
+}
+
+.incarousel {
+  top: 40vh;
+}
+
+.navbar {
+  background-color: #f8f9fa;
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+  height: 70px;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.08), 0 3px 3px rgba(0, 0, 0, 0.12);
+
+}
+
+.klk {
+    margin-top: 17.5vh;
+}
+
+.overview {
+    /* margin-bottom: 2rem; */
+    letter-spacing: 1px;
+}
+
+.para1 {
+    border-bottom: 0.5px solid black;
+    font-size: 0.8rem;
+}
+.para1 {
+    border-bottom: 0.5px solid black;
+    font-size: 0.8rem;
+}
+
+.para2 {
+    font-size: 0.8rem;
+    color: grey;
+    cursor: pointer;
+}
+
+.para2:hover {
+    border-bottom: 0.5px solid black;
+    color: black;
+    transition-timing-function: ease-in-out;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+
+.search {
+    height: 9vh;
+    width: 18vw;
+    padding-top: 2.5vh;
+    color: grey;
+    font-weight: 300;
+    font-size: 0.8rem;
+    align-items: center;
+    border-radius: 0.1rem;
+
+}
+
+.mtext {
+    font-size: 0.8rem;
+    color: grey;
+}
+
+.micon {
+    font-size: 0.8rem;
+    color: grey;
+}
+
+.mtextt {
+    font-size: 0.9rem;
+    color: grey;
+}
+
+.micon:hover,
+.mtext:hover {
+    color: #6c79e0;
+}
+.LOADMORE {
+    height: 2.5rem;
+    width: 130px;
+    background-color: #e6e6e6;
+    border-radius: 1.5rem;
+    font-size: 1rem;
+    margin-left: 40vw;
+    margin-top: 1rem;
+    margin-bottom: 6rem;
+}
+.LOADMORE:hover {
+    color: #e6e6e6;
+    background-color: black;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+
+.paraaa {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.footer {
+  background-color: #222222;
+  padding: 5rem 0;
+  /* Instead of fixed height */
+}
+
+.foot {
+  color: #e6e6e6;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.foott {
+  color: grey;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.8rem;
+}
+.search {
+  height: 9vh;
+  width: 18vw;
+  padding-top: 2.5vh;
+  color: grey;
+  font-weight: 300;
+  font-size: 0.8rem;
+  align-items: center;
+  border-radius: 0.1rem;
+
+}
+
+.search:hover {
+  background-color: #6c79e0;
+  color: white;
+  transition-timing-function: ease-in-out;
+  transition-duration: 0.2s;
+  transition-delay: 0.05s;
+}
+
+
+.foott1 {
+  color: grey;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.foott1:hover,
+.foott:hover {
+  color: #6c79e0;
+  transition: color 0.2s ease-in-out;
+}
+
+input {
+  background-color: #222222;
+  border: none;
+  font-size: 0.9rem;
+  border-bottom: solid 1px grey;
+  width: 100%;
+  /* Full width inside column */
+  padding: 0.5rem 0;
+  color: white;
+}
+
+
+
+.ff {
+  font-size: 0.8rem;
+  color: grey;
+  margin-right: 1rem;
+}
+
+.ff:hover {
+  color: #6c79e0;
+  transition: color 0.2s ease-in-out;
+}
+
+.red {
+  background-color: #222222;
+  /* Remove fixed height */
+  padding: 3rem 0;
+}
+
+.visa {
+  height: 3vh;
+  max-width: 5vh;
+}
+
+.vvv {
+  font-size: 0.8rem;
+  color: grey;
+}
+
+.klk {
+  margin-top: 17.5vh;
+}
+
+.imi {
+  margin-top: 5vh;
+}
+
+.nnn {
+  color: #6c79e0;
+}
